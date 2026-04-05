@@ -1,0 +1,44 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          DEFAULT: "#1E5EFF",
+          dark: "#1649CC",
+          light: "#EBF2FF",
+        },
+        secondary: {
+          DEFAULT: "#22A45D",
+          dark: "#1A824A",
+          light: "#E9F6EE",
+        },
+        accent: {
+          DEFAULT: "#6EDC8C",
+        },
+        background: "#F8F9FB",
+        "text-primary": "#111827",
+        "text-secondary": "#6B7280",
+      },
+      fontFamily: {
+        poppins: ["Poppins", "sans-serif"],
+        inter: ["Inter", "sans-serif"],
+      },
+      borderRadius: {
+        '16': '16px',
+        '20': '20px',
+      },
+      boxShadow: {
+        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+      },
+      gridTemplateColumns: {
+        'auto-fill': 'repeat(auto-fill, minmax(300px, 1fr))',
+      }
+    },
+  },
+  plugins: [],
+}

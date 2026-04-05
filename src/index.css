@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1E5EFF;
+  --color-primary-dark: #1649CC;
+  --color-primary-light: #EBF2FF;
+  
+  --color-secondary: #22A45D;
+  --color-secondary-dark: #1A824A;
+  --color-secondary-light: #E9F6EE;
+  
+  --color-accent: #6EDC8C;
+  
+  --color-background: #F8F9FB;
+  --color-text-primary: #111827;
+  --color-text-secondary: #6B7280;
+
+  --font-poppins: "Poppins", sans-serif;
+  --font-inter: "Inter", sans-serif;
+
+  --radius-16: 16px;
+  --radius-20: 20px;
+
+  --shadow-soft: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+
+  --grid-auto-fill: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap');
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    font-family: var(--font-inter);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-16);
+    font-family: var(--font-poppins);
+    font-weight: 600;
+    transition: all 0.3s;
+  }
+  .btn:active {
+    transform: scale(0.95);
+  }
+  .btn-primary {
+    background-color: var(--color-primary);
+    color: white;
+    box-shadow: var(--shadow-soft);
+  }
+  .btn-primary:hover {
+    background-color: var(--color-primary-dark);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  }
+  .btn-outline {
+    border: 2px solid var(--color-primary);
+    color: var(--color-primary);
+  }
+  .btn-outline:hover {
+    background-color: var(--color-primary-light);
+  }
+  .glass {
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .section-padding {
+    padding: 5rem 1.5rem;
+    max-width: 80rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
